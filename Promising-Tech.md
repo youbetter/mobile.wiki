@@ -1,0 +1,2 @@
+* [React-Cordova-Boilerplate](https://github.com/unimonkiez/react-cordova-boilerplate) with React Router, Redux, Webpack, Babel, Karma and ESLint
+* [Pouch-Redux-Middleware](https://github.com/pgte/pouch-redux-middleware) for [building collaborative, offline-first apps](http://blog.yld.io/2015/11/30/building-realtime-collaborative-offline-first-apps-with-react-redux-pouchdb-and-web-sockets/)
